@@ -40,7 +40,7 @@ scholar:
     | replace_first: 'Berger, C.', '<b>Berger, C.</b>'
     | replace: 'CFSTAR', '<sup>*</sup>'
     | replace: 'UGSTAR', '<sup>**</sup>' }}" 
-  bibliography: My_papers!.bib
+  bibliography: pubs_titlecase.bib
   sort_by: year
   order: descending
 
