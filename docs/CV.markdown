@@ -8,7 +8,7 @@ This CV was written in LaTeX and compiled in [Overleaf](https://overleaf.com).
 
 <div class="cv-container" style="width: 100%; height: 800px; margin-bottom: 20px;">
     <iframe 
-        src="{{ 'CV-16.pdf' | relative_url }}" 
+        src="{{ 'CV_Berger.pdf' | relative_url }}" 
         width="100%" 
         height="100%" 
         style="border: none;">

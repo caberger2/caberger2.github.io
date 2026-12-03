@@ -30,8 +30,6 @@ github_username:  caberger2
 theme: minima
 plugins:
   - jekyll-feed
-
-plugins:
   - jekyll-scholar
 scholar:
   style: apa
@@ -42,7 +40,7 @@ scholar:
     | replace_first: 'Berger, C.', '<b>Berger, C.</b>'
     | replace: 'CFSTAR', '<sup>*</sup>'
     | replace: 'UGSTAR', '<sup>**</sup>' }}" 
-  bibliography: publications.bib
+  bibliography: My_papers!.bib
   sort_by: year
   order: descending
 
